@@ -1,0 +1,14 @@
+\begin{table}[htbp]\centering\footnotesize
+\caption{Static benchmarks of the stage game for every simulated market: Bertrand--Nash ($N$), Stackelberg ($S$) and joint-profit maximum ($M$). Prices and profits are per firm (leader $L$, follower $F$); $\Delta^S$ is the profit gain of the Stackelberg outcome; ``Step'' is the distance between adjacent prices on the 15-point grid.}\label{tab:bench}
+\setlength{\tabcolsep}{3pt}\begin{tabular}{llccccccccccccc}\toprule
+Scale & Market & $c_L$ & $p^N_L$ & $p^N_F$ & $p^S_L$ & $p^S_F$ & $p^M_L$ & $p^M_F$ & $\pi^N_L$ & $\pi^N_F$ & $\pi^S_L$ & $\pi^S_F$ & $\Delta^S$ & Step\\\midrule
+baseline & 1L1F & 1 & 1.473 & 1.473 & 1.638 & 1.545 & 1.925 & 1.925 & 0.223 & 0.223 & 0.237 & 0.295 & 0.375 & 0.039\\
+baseline & 1L1F & 0.9 & 1.411 & 1.447 & 1.580 & 1.519 & 1.865 & 1.965 & 0.261 & 0.197 & 0.276 & 0.269 & 0.338 & 0.048\\
+baseline & 1L2F & 0.9 & 1.301 & 1.357 & 1.357 & 1.368 & 1.929 & 2.029 & 0.151 & 0.107 & 0.153 & 0.118 & 0.055 & 0.062\\
+baseline & 2L1F & 0.9 & 1.286 & 1.346 & 1.307 & 1.351 & 1.954 & 2.054 & 0.136 & 0.096 & 0.140 & 0.101 & 0.035 & 0.066\\
+baseline & 1L3F & 0.9 & 1.257 & 1.324 & 1.284 & 1.327 & 1.977 & 2.077 & 0.107 & 0.074 & 0.107 & 0.077 & 0.018 & 0.070\\
+e-commerce & 1L1F & 24 & 31.52 & 33.56 & 31.95 & 33.64 & 33.78 & 37.78 & 175.84 & 78.04 & 176.32 & 81.95 & 0.125 & 0.537\\
+e-commerce & 1L2F & 24 & 30.64 & 33.10 & 31.00 & 33.14 & 34.35 & 38.35 & 132.07 & 54.86 & 132.37 & 56.95 & 0.059 & 0.661\\
+\bottomrule\end{tabular}
+\par\smallskip\footnotesize Baseline scale: $\beta=4$, $b_i=8$, $\eta=0$, $c_F=1$, $\Lambda=1$. E-commerce scale: $\beta=0.25$, $b_i=0$, $\eta=-8.5$, $c_F=28$, $\Lambda=50$.
+\end{table}

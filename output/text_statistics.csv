@@ -1,0 +1,221 @@
+where,what,computed,paper,ok
+Results,sessions (structure_long reruns 50 sessions with a longer cap),14690.0,14690,True
+Sec. 7.4,discount-factor sweep sessions,2300.0,2300,True
+Sec. 4,"delta_F^N, joint maximum, c_L = 0.9",0.532976322589514,0.533,True
+Sec. 4,"delta_L^N, joint maximum, c_L = 0.9",0.2703642998229235,0.27,True
+Sec. 4,"delta_F^S, joint maximum, c_L = 0.9",0.8500856952050639,0.85,True
+Sec. 4,largest latency sustaining the joint maximum at delta = 0.95,25.0,25,True
+Sec. 4,"same, equal costs",18.0,18,True
+Sec. 4,"smallest sustainable profit gain, D <= 4, delta >= 0.8 (fine price grid)",0.9997644364128152,>=0.99,True
+Sec. 4,"smallest sustainable profit gain, D <= 4, delta >= 0.8 (learning grid)",0.9955442103962512,>=0.99,True
+Sec. 7.1,"myopic, D = 0, leader price, c_L = 0.9",1.589202366207154,1.589,True
+Sec. 7.1,"myopic, D = 0, follower price, c_L = 0.9",1.5435634648256746,1.544,True
+Sec. 7.1,"myopic, D = 0, leader price, c_L = 1.0",1.613270129227559,1.613,True
+Sec. 7.1,"myopic, D = 0, follower price, c_L = 1.0",1.5441058241619467,1.544,True
+Sec. 7.1,"myopic, D >= 2: largest distance of mean prices from Nash prices",0.012263381060177325,<0.013,True
+Sec. 7.1,"myopic, D >= 2: lowest profit gain",-0.041961952938093725,-0.04,True
+Sec. 7.1,"myopic, D >= 2: highest profit gain",-0.0009473186503545123,0,True
+Results 1-2,"profit gain, D = 0, c_L = 0.9",0.8602656542505855,0.86,True
+Results 1-2,"profit gain, D = 1, c_L = 0.9",0.8204779589374528,0.82,True
+Results 1-2,"profit gain, D = 2, c_L = 0.9",0.6893484356035313,0.69,True
+Results 1-2,"profit gain, D = 4, c_L = 0.9",0.3709248605156389,0.37,True
+Result 1,"Stackelberg profit gain, c_L = 0.9",0.33831578405999385,0.34,True
+Results 1-2,"consumer-surplus loss, D = 0, c_L = 0.9",0.7463744101552109,0.75,True
+Result 2,"consumer-surplus loss, D = 4, c_L = 0.9",0.29105326730555325,0.29,True
+Results 1-2,"sessions at a fixed price pair (%), D = 0, c_L = 0.9",96.5,96,True
+Results 1-2,"sessions at a fixed price pair (%), D = 1, c_L = 0.9",64.5,65,True
+Results 1-2,"sessions at a fixed price pair (%), D = 2, c_L = 0.9",27.500000000000004,28,True
+Results 1-2,"sessions at a fixed price pair (%), D = 4, c_L = 0.9",16.0,16,True
+Result 2,"Mann-Whitney p, D = 0 vs 1, c_L = 0.9",0.011389828475316851,0.011,True
+Results 1-2,"profit gain, D = 0, c_L = 1.0",0.8699333181393473,0.87,True
+Results 1-2,"profit gain, D = 1, c_L = 1.0",0.8449308982937345,0.84,True
+Results 1-2,"profit gain, D = 2, c_L = 1.0",0.7144270665609489,0.71,True
+Results 1-2,"profit gain, D = 4, c_L = 1.0",0.3750759007292848,0.38,True
+Result 1,"Stackelberg profit gain, c_L = 1.0",0.37512300456689907,0.38,True
+Results 1-2,"consumer-surplus loss, D = 0, c_L = 1.0",0.7311211988810158,0.73,True
+Result 2,"consumer-surplus loss, D = 4, c_L = 1.0",0.2892032720325298,0.29,True
+Results 1-2,"sessions at a fixed price pair (%), D = 0, c_L = 1.0",97.0,97,True
+Results 1-2,"sessions at a fixed price pair (%), D = 1, c_L = 1.0",65.0,65,True
+Results 1-2,"sessions at a fixed price pair (%), D = 2, c_L = 1.0",24.0,24,True
+Results 1-2,"sessions at a fixed price pair (%), D = 4, c_L = 1.0",11.0,11,True
+Result 2,"Mann-Whitney p, D = 0 vs 1, c_L = 1.0",0.09009012170201511,0.09,True
+Result 2,"Mann-Whitney p, D = 1 vs 2",3.9820793569921403e-10,<1e-09,True
+Result 2,"Mann-Whitney p, D = 2 vs 4",2.0436789145633006e-42,<1e-41,True
+Result 1,"prices at D = 0, leader",1.77936445529665,1.78,True
+Result 1,"prices at D = 0, follower",1.777581685711436,1.78,True
+Result 3,"equal costs, D = 0: follower profit",0.3306426197040533,0.331,True
+Result 3,"equal costs, D = 0: leader profit",0.31453643154332034,0.315,True
+Result 3,"follower profit above own Nash profit (%), D = 0",62.17203909285125,62,True
+Result 3,"follower profit above own Nash profit (%), D = 1",52.79178875673447,53,True
+Result 3,"follower profit above own Nash profit (%), D = 2",39.4597307580723,39,True
+Result 3,"follower profit above own Nash profit (%), D = 4",19.340636207077,19,True
+Result 3,"leader profit above own Nash profit (%), D = 0",37.8484670910765,38,True
+Result 3,"same, lowest for D <= 2",37.8484670910765,38,True
+Result 3,"same, highest for D <= 2",41.01986721494264,41,True
+Result 3,"same, D = 4",21.96883269504124,22,True
+Result 4,"D = 0, leader deviates: follower cuts in the same period (%)",98.96373056994818,99,True
+Result 4,"D = 0, leader deviates: back at pre-shock prices after ten periods (%)",100.0,100,True
+Result 4,"D = 0, follower deviates: leader cuts in the next period (%)",97.40932642487047,97,True
+Result 4,"D = 0, follower deviates: back at pre-shock prices after ten periods (%)",100.0,100,True
+Result 4,"D = 2, leader deviates: back at pre-shock prices after ten periods (%)",47.27272727272727,47,True
+Result 4,"D = 4, leader deviates: punished within five periods (%)",50.0,50,True
+Result 4,"D = 4, leader deviates: deepest cut within five periods (%)",4.821982916855706,5,True
+"Results 4, 9","deepest cut within eight periods, D = 0, smallest (%)",15.256398764902515,15,True
+"Results 4, 9","deepest cut within eight periods, D = 0, largest (%)",20.559977639811205,21,True
+Result 9,"deepest cut, phi = 0, D <= 2, smallest (%)",15.256398764902515,15,True
+Result 9,"deepest cut, phi = 0, D <= 2, largest (%)",20.559977639811205,21,True
+Result 9,"deepest cut, phi = 50, D <= 2, smallest (%)",4.199129109499981,4,True
+Result 9,"deepest cut, phi = 50, D <= 2, largest (%)",7.890121645531606,8,True
+Result 4,"leader deviation unprofitable (%), D = 0",100.0,100,True
+Result 4,"follower deviation unprofitable (%), D = 0",99.5,99.5,True
+Result 4,"leader deviation unprofitable (%), D = 1",94.0,94,True
+Result 4,"follower deviation unprofitable (%), D = 1",94.0,94,True
+Result 4,"leader deviation unprofitable (%), D = 2",87.0,87,True
+Result 4,"follower deviation unprofitable (%), D = 2",90.0,90,True
+Result 4,"leader deviation unprofitable (%), D = 4",59.5,60,True
+Result 4,"follower deviation unprofitable (%), D = 4",73.5,74,True
+Result 5,"gap between sustainable and learned gain, D = 0, delta = 0.95",0.13973339478987445,0.14,True
+Result 5,"gap, D = 4, delta = 0.95",0.6290741885248211,0.63,True
+Result 5,"gap, D = 4, delta = 0.8",0.8448960644555127,0.84,True
+Result 5,"sustainable gain at delta = 0.95, smallest over D <= 4",0.99999904904046,1,True
+Result 6,D = 2: mean absolute difference from the D = 1 curve at delta^2,0.057120804786184885,0.06,True
+Result 6,D = 2: largest absolute difference at delta >= 0.95,0.01573336213153287,<0.02,True
+Result 6,"D = 2, delta = 0.95: learned gain",0.6893484356035313,0.69,True
+Result 6,"D = 1, delta = 0.90: learned gain",0.687001652789001,0.69,True
+Result 6,D = 4: mean difference from the D = 1 curve at delta^4,-0.1108895502789087,-0.11,True
+Result 6,D = 4: difference at delta = 0.975,-0.2515645739115794,-0.25,True
+Result 7,"D = 0, delta = 0.975",0.8959385298369633,0.9,True
+Result 7,"D = 0, delta = 0.5",0.6284052759420071,0.63,True
+Result 7,"D = 1, delta = 0.975",0.8982871745716102,0.9,True
+Result 7,"D = 1, delta = 0.5",0.2371689943924717,0.24,True
+Result 7,delta = 0.8: D = 0,0.7860086067317968,0.79,True
+Result 7,delta = 0.8: D = 1,0.4920250524471065,0.49,True
+Result 7,"delta = 0.8: Mann-Whitney p, D = 0 vs 1",2.1309591358384983e-46,<1e-45,True
+Result 7,delta = 0.9: D = 0,0.8241585239803476,0.82,True
+Result 7,delta = 0.9: D = 1,0.687001652789001,0.69,True
+Result 7,"delta = 0.9: Mann-Whitney p, D = 0 vs 1",1.4121827602814931e-09,<1e-08,True
+Result 7,delta = 0.975: D = 0,0.8959385298369633,0.9,True
+Result 7,delta = 0.975: D = 1,0.8982871745716102,0.9,True
+Result 7,"delta = 0.975: Mann-Whitney p, D = 0 vs 1",0.482863685015398,0.48,True
+Sec. 7.4,every sweep session converged (share),1.0,1,True
+Result 8,"follower: real-time vs D = 4 profit (%), c_L = 0.9",35.89004068275137,36,True
+Result 8,"follower: gain as % of real-time profit, c_L = 0.9",26.41108980645623,26,True
+"Results 8, 8b","leader: D = 1 vs D = 0 profit (%), c_L = 0.9",2.300642285540122,2.3,True
+Result 8,"leader profit, Mann-Whitney p, D = 0 vs 1, c_L = 0.9",0.003375087655311856,0.003,True
+Result 8,"leader profit, Mann-Whitney p, D = 1 vs 2, c_L = 0.9",0.004421106287080142,0.004,True
+Result 8,"latency maximising industry profit, c_L = 0.9",0.0,0,True
+Result 8,"latency maximising consumer surplus, c_L = 0.9",4.0,4,True
+Result 8,"latency maximising total welfare, c_L = 0.9",4.0,4,True
+Result 8b,"consumer surplus, D = 4 minus D = 0, c_L = 0.9",0.1910220628095305,0.19,True
+Result 8b,"total welfare, D = 4 minus D = 0, c_L = 0.9",0.06510150860746244,0.065,True
+Result 8b,"same, consumer surplus in % of industry profit at D = 0, c_L = 0.9",28.114262502284394,28,True
+Result 8b,"same, welfare in % of industry profit at D = 0, c_L = 0.9",9.581515744125916,9.6,True
+Result 8b,"leader: D = 2 vs D = 0 profit (%), c_L = 0.9",0.23163058495736522,0.2,True
+Result 8b,"leader: D = 4 vs D = 0 profit (%), c_L = 0.9",-11.519630744637578,-12,True
+Result 8,"follower: real-time vs D = 4 profit (%), c_L = 1.0",27.81897470787289,28,True
+Result 8,"follower: gain as % of real-time profit, c_L = 1.0",21.764354448510073,22,True
+"Results 8, 8b","leader: D = 1 vs D = 0 profit (%), c_L = 1.0",2.2288704453022667,2.2,True
+Result 8,"leader profit, Mann-Whitney p, D = 0 vs 1, c_L = 1.0",0.0008081711616618454,0.0008,True
+Result 8,"leader profit, Mann-Whitney p, D = 1 vs 2, c_L = 1.0",7.463984174136824e-07,<1e-06,True
+Result 8,"latency maximising industry profit, c_L = 1.0",0.0,0,True
+Result 8,"latency maximising consumer surplus, c_L = 1.0",4.0,4,True
+Result 8,"latency maximising total welfare, c_L = 1.0",4.0,4,True
+Result 8b,"consumer surplus, D = 4 minus D = 0, c_L = 1.0",0.171472851571646,0.17,True
+Result 8b,"total welfare, D = 4 minus D = 0, c_L = 1.0",0.058087354933464175,0.058,True
+Result 8b,"same, consumer surplus in % of industry profit at D = 0, c_L = 1.0",26.577560328427364,27,True
+Result 8b,"same, welfare in % of industry profit at D = 0, c_L = 1.0",9.00329215915481,9,True
+Result 8b,"leader: D = 2 vs D = 0 profit (%), c_L = 1.0",-1.4542195320957352,-1.5,True
+Result 8b,"leader: D = 4 vs D = 0 profit (%), c_L = 1.0",-13.169623857148416,-13,True
+Result 8b,"follower's value of real-time over D = 1, per period",0.01850840771277007,0.019,True
+Result 8b,"same, % of real-time profit",5.78413540866076,6,True
+Result 8b,"same, % of real-time profit, equal costs",3.852907481093907,4,True
+Result 8b,"follower's value of real-time over D = 2, per period",0.04481422645403066,0.045,True
+Result 8b,"same, % of real-time profit",14.005070455934185,14,True
+Result 8b,"same, % of real-time profit, equal costs",9.392837906922853,9,True
+Result 8b,"follower's value of real-time over D = 4, per period",0.08451171761030035,0.085,True
+Result 8b,"same, % of real-time profit",26.41108980645623,26,True
+Result 8b,"same, % of real-time profit, equal costs",21.764354448510073,22,True
+Result 8b,"leader's value of D = 1 over D = 0, per period",0.008269963037000005,0.008,True
+Result 8b,ratio of the two values,10.219116727873265,10,True
+Result 8b,consumer-surplus loss at D = 0 (%),74.63744101552109,75,True
+Result 8b,consumer-surplus loss at D = 4 (%),29.105326730555326,29,True
+Result 9,"profit gain, D = 0, phi = 0",0.8602656542505855,0.86,True
+Result 9,"profit gain, D = 0, phi = 50",0.7786156345280009,0.78,True
+Result 9,"profit gain, D = 1, phi = 0",0.8204779589374528,0.82,True
+Result 9,"profit gain, D = 1, phi = 50",0.6982469275618343,0.7,True
+Result 9,"profit gain, D = 2, phi = 0",0.6893484356035313,0.69,True
+Result 9,"profit gain, D = 2, phi = 50",0.5721726593983832,0.57,True
+Result 9,"profit gain, D = 4, phi = 0",0.3709248605156389,0.37,True
+Result 9,"profit gain, D = 4, phi = 50",0.5186638510322815,0.52,True
+Result 9,"D = 4, phi = 0: sessions at a fixed price pair (%)",16.0,16,True
+Result 9,"D = 4, phi = 0: mean cycle length",7.975,8,True
+Result 9,"D = 4, phi = 0: leader deviation unprofitable (%)",59.5,60,True
+Result 9,"D = 4, phi = 50: sessions at a fixed price pair (%)",98.5,98.5,True
+Result 9,"D = 4, phi = 50: mean cycle length",1.03,1,True
+Result 9,"D = 4, phi = 50: leader deviation unprofitable (%)",84.0,84,True
+Result 9,"adjustment costs paid, largest cell mean (% of gross profit)",0.5499750981559444,<0.6,True
+Result 10,"1L2F: profit gain, D = 0",0.6128199234651862,0.61,True
+Result 10,"1L2F: profit gain, D = 4",0.2614727597632851,0.26,True
+Result 10,"1L2F: Mann-Whitney p, D = 0 vs 4",2.5092809240685555e-34,<1e-16,True
+Result 10,"1L2F: Mann-Whitney p, D = 0 vs 1",0.2235931675995999,>=0.066,True
+Result 10,"2L1F: profit gain, D = 0",0.6682311091922779,0.67,True
+Result 10,"2L1F: profit gain, D = 4",0.30093863406166765,0.3,True
+Result 10,"2L1F: Mann-Whitney p, D = 0 vs 4",6.6373681513133445e-34,<1e-16,True
+Result 10,"2L1F: Mann-Whitney p, D = 0 vs 1",0.0662026898719191,>=0.066,True
+Result 10,"1L3F: profit gain, D = 0",0.5404716289864151,0.54,True
+Result 10,"1L3F: profit gain, D = 4",0.10332482940646129,0.1,True
+Result 10,"1L3F: Mann-Whitney p, D = 0 vs 4",2.1936827381793073e-17,<1e-16,True
+Result 10,"1L3F: Mann-Whitney p, D = 0 vs 1",0.06617261258919761,>=0.066,True
+Result 10,largest Stackelberg profit gain with three or four firms,0.054818638189816894,0.055,True
+Result 10,cells in which leaders earn more than followers (share),1.0,1,True
+Result 10,"four firms, D = 4, cap 2e7: converged sessions",0.0,0,True
+Result 10,"four firms, D = 4, cap 5e7: converged sessions",5.0,5,True
+Result 10,"four firms, D = 4, cap 2e7: profit gain",0.120791940072385,0.12,True
+Result 10,"four firms, D = 4, cap 5e7: profit gain",0.10332482940646129,0.1,True
+Sec. 7.8,"robust_stoch: profit gain, D = 0",0.8826041531880707,0.88,True
+Sec. 7.8,"robust_stoch: profit gain, D = 1",0.8356793874462979,0.84,True
+Sec. 7.8,"robust_beps1e6: profit gain, D = 0",0.8500795567446423,0.85,True
+Sec. 7.8,"robust_beps1e6: profit gain, D = 1",0.7431814783477694,0.74,True
+Sec. 7.8,"robust_alpha005: profit gain, D = 0",0.8173615178832704,0.82,True
+Sec. 7.8,"robust_alpha005: profit gain, D = 1",0.8654912006224822,0.87,True
+Sec. 7.8,"robust_beps2e5: profit gain, D = 0",0.7925290064844481,0.79,True
+Sec. 7.8,"robust_beps2e5: profit gain, D = 1",0.816620219896716,0.82,True
+Sec. 7.8,"robust_delta080: profit gain, D = 0",0.7860086067317968,0.79,True
+Sec. 7.8,"robust_delta080: profit gain, D = 1",0.4920250524471065,0.49,True
+Sec. 7.8,"robust_ecommerce_1L1F: profit gain, D = 0",0.7454070797142134,0.75,True
+Sec. 7.8,"robust_ecommerce_1L1F: profit gain, D = 1",0.6706606132774897,0.67,True
+Sec. 7.8,"robust_ecommerce_1L2F: profit gain, D = 0",0.5612738485321258,0.56,True
+Sec. 7.8,"robust_ecommerce_1L2F: profit gain, D = 1",0.5335624215804955,0.53,True
+Sec. 7.8,learning-parameter variants: lowest profit gain,0.7431814783477694,0.74,True
+Sec. 7.8,learning-parameter variants: highest profit gain,0.8654912006224822,0.87,True
+Sec. 7.8,"delta = 0.8: Mann-Whitney p, D = 0 vs 1",2.1309591358384983e-46,<1e-45,True
+Sec. 7.8,every robustness session converged (share),1.0,1,True
+Sec. 7.8,robust_ecommerce_1L1F: Stackelberg profit gain,0.12504032068744095,0.125,True
+Sec. 7.8,robust_ecommerce_1L2F: Stackelberg profit gain,0.0590360060889312,0.059,True
+Sec. 7.9,tabular learner sessions,4000.0,4000,True
+Sec. 7.9,tabular learner sessions that did not converge,1.0,1,True
+Result 11,"SARSA and Q(lambda), D = 0: lowest",0.7856205537113047,0.79,True
+Result 11,"SARSA and Q(lambda), D = 0: highest",0.8322684735119423,0.83,True
+Result 11,"SARSA and Q(lambda), D = 4: lowest",0.3037755837849313,0.3,True
+Result 11,"SARSA and Q(lambda), D = 4: highest",0.351598527742024,0.35,True
+Result 11,"SARSA and Q(lambda): largest Mann-Whitney p, D = 0 vs 4",9.380326819523044e-63,<1e-60,True
+Result 11,"memory2_m7: profit gain, D = 2",0.7282239821123881,0.73,True
+Result 11,"memory2_m7: profit gain, D = 1",0.7566968607945913,0.76,True
+Result 11,"memory1_m7: profit gain, D = 2",0.5178032255873566,0.52,True
+Result 11,"memory1_m7: profit gain, D = 1",0.7088236308656355,0.71,True
+Result 11,"memory2_m7: profit gain, D = 4",0.5098411993539272,0.51,True
+Result 11,"memory2_m7: profit gain, D = 0",0.7443070579535142,0.74,True
+Result 11,"memory1_m7: profit gain, D = 0",0.8590015576183798,0.86,True
+Result 11,"dqn: profit gain, D = 0",0.8244413190281247,0.82,True
+Result 11,"dqn: profit gain, D = 1",0.773443386664684,0.77,True
+Result 11,"dqn: profit gain, D = 2",0.5829810756984098,0.58,True
+Result 11,"dqn: profit gain, D = 4",0.5235645417538498,0.52,True
+Result 11,"two-period memory: Mann-Whitney p, D = 1 vs 4",3.7623806433630573e-44,<1e-43,True
+Result 11,"DQN: largest Mann-Whitney p, D <= 1 vs 4",2.118933550530863e-12,<1e-11,True
+Result 11,"DQN: Mann-Whitney p, D = 2 vs 4",0.06810583887854284,0.07,True
+Result 11,"DQN, D = 4: sessions at a fixed price pair (%)",56.99999999999999,57,True
+Result 11,"Q-learning, D = 4: sessions at a fixed price pair (%)",16.0,16,True
+Result 11,"DQN: leader deviation unprofitable, lowest (%)",41.0,41,True
+Result 11,"DQN: leader deviation unprofitable, highest (%)",66.0,66,True
+Result 11,"Q-learning: leader deviation unprofitable, lowest (%)",59.5,60,True
+Result 11,"Q-learning: leader deviation unprofitable, highest (%)",100.0,100,True

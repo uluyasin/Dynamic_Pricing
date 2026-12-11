@@ -1,0 +1,44 @@
+\begin{table}[htbp]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Other learning algorithms (Section~\ref*{sec:learners} of the paper): details by learner and follower latency $D$ (duopoly with a leader cost advantage, $\phi=0$, $\delta=0.95$). Conv.: share of sessions meeting the stopping rule (tabular learners; the DQN is trained for a fixed $4\times10^{5}$ periods). Fixed: share of sessions ending at a single price pair. Cycle: mean length of the limit cycle. Unprof.\ dev.: share of sessions in which a one-period deviation to the static best response is unprofitable for the leader / follower. At a Bertrand--Nash outcome the static best response is the price already charged, so the deviation gain is zero and is not counted as unprofitable; this explains the zeros in the last block. The last block is the DQN with myopic firms ($\delta=0$; 10 sessions per latency), whose static benchmarks on the grid are the Stackelberg outcome for $D=0$ ($\Delta^S=0.34$) and the Bertrand--Nash outcome for $D\ge1$ ($\Delta=0$).}\label{tab:learners_detail}
+\begin{tabular}{llrcccccc}\toprule
+Learner & $D$ & $n$ & $\Delta$ & $\Gamma$ & Conv. & Fixed & Cycle & Unprof.\ dev.\ (L/F)\\\midrule
+Q-learning (baseline) & 0 & 200 & 0.86 & 0.75 & 1.00 & 0.96 & 1.0 & 1.00 / 0.99\\
+ & 1 & 200 & 0.82 & 0.71 & 1.00 & 0.65 & 1.5 & 0.94 / 0.94\\
+ & 2 & 200 & 0.69 & 0.61 & 1.00 & 0.28 & 4.0 & 0.87 / 0.90\\
+ & 4 & 200 & 0.37 & 0.29 & 1.00 & 0.16 & 8.0 & 0.59 / 0.73\\
+\addlinespace[3pt]
+SARSA & 0 & 200 & 0.79 & 0.66 & 1.00 & 0.89 & 1.1 & 0.97 / 0.98\\
+ & 1 & 200 & 0.73 & 0.61 & 1.00 & 0.66 & 1.5 & 0.92 / 0.93\\
+ & 2 & 200 & 0.53 & 0.44 & 1.00 & 0.29 & 4.3 & 0.82 / 0.80\\
+ & 4 & 200 & 0.30 & 0.23 & 1.00 & 0.22 & 8.2 & 0.56 / 0.73\\
+\addlinespace[3pt]
+Q($\lambda$), $\lambda=0.5$ & 0 & 200 & 0.83 & 0.71 & 1.00 & 0.96 & 1.0 & 1.00 / 0.99\\
+ & 1 & 200 & 0.80 & 0.67 & 1.00 & 0.78 & 1.4 & 0.95 / 0.96\\
+ & 2 & 200 & 0.65 & 0.55 & 1.00 & 0.26 & 3.8 & 0.89 / 0.89\\
+ & 4 & 200 & 0.35 & 0.28 & 1.00 & 0.17 & 12.2 & 0.57 / 0.72\\
+\addlinespace[3pt]
+Q($\lambda$), $\lambda=0.9$ & 0 & 200 & 0.79 & 0.67 & 1.00 & 0.92 & 1.2 & 0.99 / 0.99\\
+ & 1 & 200 & 0.66 & 0.55 & 1.00 & 0.55 & 2.3 & 0.85 / 0.90\\
+ & 2 & 200 & 0.53 & 0.44 & 1.00 & 0.18 & 6.4 & 0.77 / 0.79\\
+ & 4 & 200 & 0.35 & 0.30 & 0.99 & 0.02 & 28.6 & 0.62 / 0.67\\
+\addlinespace[3pt]
+7 prices, 1-period memory & 0 & 200 & 0.86 & 0.75 & 1.00 & 0.98 & 1.0 & 0.99 / 1.00\\
+ & 1 & 200 & 0.71 & 0.57 & 1.00 & 0.92 & 1.1 & 0.88 / 0.94\\
+ & 2 & 200 & 0.52 & 0.39 & 1.00 & 0.78 & 1.4 & 0.41 / 0.75\\
+ & 4 & 200 & 0.42 & 0.31 & 1.00 & 0.73 & 1.7 & 0.21 / 0.76\\
+\addlinespace[3pt]
+7 prices, 2-period memory & 0 & 200 & 0.74 & 0.61 & 1.00 & 0.57 & 1.8 & 0.95 / 0.92\\
+ & 1 & 200 & 0.76 & 0.65 & 1.00 & 0.41 & 3.0 & 0.87 / 0.90\\
+ & 2 & 200 & 0.73 & 0.64 & 1.00 & 0.10 & 5.8 & 0.81 / 0.81\\
+ & 4 & 200 & 0.51 & 0.42 & 1.00 & 0.18 & 6.9 & 0.51 / 0.79\\
+\addlinespace[3pt]
+Deep Q-network & 0 & 100 & 0.82 & 0.80 & -- & 0.82 & 1.4 & 0.62 / 0.71\\
+ & 1 & 100 & 0.77 & 0.69 & -- & 0.62 & 2.0 & 0.66 / 0.75\\
+ & 2 & 100 & 0.58 & 0.50 & -- & 0.49 & 2.9 & 0.50 / 0.47\\
+ & 4 & 100 & 0.52 & 0.43 & -- & 0.57 & 5.0 & 0.41 / 0.53\\
+\addlinespace[3pt]
+DQN, myopic ($\delta=0$) & 0 & 10 & 0.39 & 0.30 & -- & 1.00 & 1.0 & 1.00 / 0.00\\
+ & 1 & 10 & -0.06 & -0.04 & -- & 0.90 & 1.1 & 0.00 / 0.00\\
+ & 2 & 10 & -0.03 & -0.02 & -- & 0.50 & 2.6 & 0.00 / 0.00\\
+ & 4 & 10 & -0.06 & -0.04 & -- & 0.80 & 1.5 & 0.00 / 0.00\\
+\bottomrule\end{tabular}\end{table}
